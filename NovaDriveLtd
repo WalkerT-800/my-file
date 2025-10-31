@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaDrive Automotives Ltd</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #0a0a0a;
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff0000, #000);
+      color: white;
+      text-align: center;
+      padding: 40px 0;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin: 0;
+    }
+
+    header p {
+      margin: 5px;
+    }
+
+    nav {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff0000;
+    }
+
+    section {
+      padding: 50px 10%;
+      margin: 20px 0;
+      border-radius: 10px;
+      background: #1a1a1a;
+      box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+    }
+
+    h2 {
+      color: #ff0000;
+      text-transform: uppercase;
+      border-bottom: 2px solid #ff0000;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #ff0000;
+    }
+
+    video {
+      width: 100%;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #ff0000;
+    }
+
+    ul {
+      list-style-type: square;
+      margin-left: 30px;
+    }
+
+    .personnel {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .person {
+      background: #222;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      width: 250px;
+      box-shadow: 0 0 10px #ff0000;
+      transition: transform 0.3s;
+    }
+
+    .person:hover {
+      transform: translateY(-5px);
+    }
+
+    .person img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background: #111;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NovaDrive Automotives Ltd</h1>
+  <p>Luxury Cars | Professional Service | Trusted Since 2010</p>
+  <p>📞 0111 655 091 | 📧 novadriveltd@gmail.com | 📍 Nairobi, Kenya</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#profile">Company Profile</a>
+  <a href="#services">Services</a>
+  <a href="#personnel">Personnel</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+  <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d" alt="NovaDrive Car Showroom">
+  <h2>Welcome to NovaDrive Automotives</h2>
+  <p>At NovaDrive, we redefine automotive excellence. Our mission is to deliver luxury, performance, and innovation to every client who walks through our doors.</p>
+  <video controls autoplay muted loop>
+    <source src="Novadrive" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</section>
+
+<section id="profile">
+  <h2>Company Profile</h2>
+  <p>NovaDrive Automotives Ltd is a premier automotive company based in Nairobi, Kenya. We specialize in the sale and servicing of luxury vehicles, automotive accessories, and custom modifications. Since our inception, NovaDrive has stood out as a brand of trust, technology, and transformation.</p>
+  <p>We partner with top global brands such as BMW, Audi, Mercedes-Benz, and Tesla to provide our clients with cutting-edge automotive experiences.</p>
+  <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="NovaDrive Showroom" width="100%" style="border-radius:10px;margin-top:20px;">
+</section>
+
+<section id="services">
+  <h2>Areas of Service</h2>
+  <ul>
+    <li>Luxury Vehicle Sales and Imports</li>
+    <li>Vehicle Servicing and Repairs</li>
+    <li>Bodywork and Car Painting</li>
+    <li>Genuine Spare Parts and Accessories</li>
+    <li>Auto Financing and Trade-ins</li>
+  </ul>
+  <img src="https://images.unsplash.com/photo-1511910849309-0e2d2d04e6dd" alt="Car Maintenance" width="100%" style="border-radius:10px;margin-top:20px;">
+</section>
+
+<section id="personnel">
+  <h2>Personnel Profile</h2>
+  <div class="personnel">
+    <div class="person">
+      <img src="IMG-20241208-WA0152" alt="CEO">
+      <h3>Mark Mwenda</h3>
+      <p>Chief Executive Officer</p>
+    </div>
+    <div class="person">
+      <img src="WhatsApp Image 2025-10-11 at 11.14.02_95bf4638" alt="Operations Manager">
+      <h3>John Otieno</h3>
+      <p>Operations Manager</p>
+    </div>
+    <div class="person">
+      <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="Chief Engineer">
+      <h3>Kevin Maina</h3>
+      <p>Chief Mechanical Engineer</p>
+    </div>
+    <div class="person">
+      <img src="https://images.unsplash.com/photo-1600181954097-3c31d7a13d1f" alt="Sales Director">
+      <h3>Susan Kamau</h3>
+      <p>Sales & Marketing Director</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 Visit our showroom at Westlands, Nairobi</p>
+  <p>📞 Call us: 0111655091</p>
+  <p>📧 Email: novadriveltd@gmail.com</p>
+  <p>🌐 Follow us on social media: @NovaDriveAutomotives</p>
+</section>
+
+<footer>
+  <p>© 2025 NovaDrive Automotives Ltd</p>
+  <p>Designed for UCI 201: Internet and WWW Practical Assignment</p>
+</footer>
+
+</body>
+</html>
